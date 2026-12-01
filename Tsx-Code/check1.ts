@@ -40,7 +40,7 @@ let removeDuplicates = [...new Set(number)]
 console.log(removeDuplicates);
 
 //find duplicates
-let findDuplicates = [...new Set(number.filter((item,index) =>number.indexOf(item)!==index))]
+let findDuplicates = [...new Set(number.filter((value,index) =>number.indexOf(value)!==index))]
 console.log(findDuplicates);
 
 //count duplicates

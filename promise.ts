@@ -12,8 +12,7 @@ promise.then((status) =>{
     console.log(status);
 });
 
-promise.catch((error)
- =>{
+promise.catch((error)=>{
     console.log(error); 
 })
 
@@ -30,8 +29,8 @@ function getscore(input: number) : Promise<string> {
 
 }
 
-getscore(90).then((message) =>{
-    console.log(message);
+getscore(90).then(() =>{
+    console.log("Test passed successfully");
 }).catch((error) =>{
     console.log(error);
 })

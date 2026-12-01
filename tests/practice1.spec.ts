@@ -3,13 +3,29 @@ test.describe("API", () =>{
 test('api check', async ({ page, request }) => {
 
 //await request.get('https://jsonplaceholder.typicode.com/users/1');
-    const mockedUser = {
+    const mockedUser = [
+        {
         id: 1,
         name: 'Leanne Graham',
         username: 'Bret',
         email: 'leanne@example.com',
-    };
+        },
+        {
+        id: 2,
+        name: 'Ervin Howell',
+        username: 'Antonette',
+        email: 'ervin@example.com'
+        },
+        {
+            id: 3,
+            name: 'Clementine Bauch',
+            username: 'Samantha',
+            email: 'clementine@example.com'
+        }
+     
+    ];
 
+    mockedUser.forEach(async(user) => {
     await page.route('https://jsonplaceholder.typicode.com/**', async route => {
         const url = route.request().url();
 
@@ -31,6 +47,7 @@ test('api check', async ({ page, request }) => {
 
     await page.goto('https://jsonplaceholder.typicode.com/');
 
+    // evaluate is used to execute JavaScript code in the context of the page
     const result = await page.evaluate(async () => {
         const response = await fetch('/users/1');
         const body = await response.json();
@@ -46,6 +63,7 @@ test('api check', async ({ page, request }) => {
         id: 1,
         username: 'Bret',
     });
+})
 });
 
 test("post method", async({page})=>{

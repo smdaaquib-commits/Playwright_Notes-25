@@ -59,3 +59,9 @@ new Map<string, number> -> key value pairs (key,value)
 .size	Returns the number of entries	charCount.size
 
 !actual === "pass" -> ! reverse the truthiness, in index ===-1 reverse the truthiness
+
+route.continue() = let request go to real server
+route.abort() = block request
+route.fulfill() = send your own fake response back immediately, Do not call the real backend, return this response instead.
+
+storageState stores browser authentication information so that tests can reuse it without repeating the UI login process.

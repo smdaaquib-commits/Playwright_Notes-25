@@ -402,8 +402,8 @@ let duplicatecheck = [...new Set(numbers6)]
 console.log(duplicatecheck)
 
 //find duplicates
-let findDuplicates = numbers6.filter((value,index) => numbers6.indexOf(value) !== index)
-console.log(findDuplicates)
+let findDuplicates2 = numbers6.filter((value,index) => numbers6.indexOf(value) !== index)
+console.log(findDuplicates2)
 
 //count duplicates
 

@@ -155,8 +155,8 @@ console.log(totalexecutiontime);
 
 let text ="aabbcdeff"
 let text1 = text.split("")
-let nonRepeatingCharacter = text1.find(char => text1.indexOf(char) === text1.lastIndexOf(char))
-console.log(nonRepeatingCharacter);
+let firstNonRepeatingCharacter = text1.find(char => text1.indexOf(char) === text1.lastIndexOf(char))
+console.log(firstNonRepeatingCharacter);
 let nonRepeatingCharacters = text1.map(char => text1.indexOf(char) === text1.lastIndexOf(char) ? char : null).filter(char => char !== null)
 console.log(nonRepeatingCharacters);
 
