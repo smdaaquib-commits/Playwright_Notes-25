@@ -1,6 +1,7 @@
 
 //before this refer playwright.config.ts for setup and storage state configuration
 //auth.setup.ts to perform login and save authentication state in the tests/playwright/.auth folder
+//storageState is used to save and reuse a browser's authentication state.
 
 import { test, expect } from "@playwright/test";
 
